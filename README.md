@@ -31,8 +31,8 @@ KISA 현행 ISMS-P 인증기준 **101개** (2023.11 안내서 기준)를 ITGC 3�
 
 | 분류 | 의미 | 매핑되는 ISMS-P 영역 | 개수 |
 |---|---|---|---|
-| **직접 (1-direct)** | ITGC 4영역(APD/PC/CO/PD)에 직결 | 2.4(물리), 2.5, 2.6, 2.7.2, 2.8, 2.9, 2.10, 2.11, 2.12 | ~49 |
-| **간접 (2-indirect)** | Entity-Level Controls (ELC, 전사수준통제) | 1장 전체, 2.1, 2.2, 2.3, 2.4.7, 2.7.1 | ~31 |
+| **직접 (1-direct)** | ITGC 4영역(APD/PC/CO/PD)에 직결 | 2.4(물리), 2.5, 2.6, 2.7.2, 2.8, 2.9, 2.10, 2.11, 2.12 | 49 |
+| **간접 (2-indirect)** | Entity-Level Controls (ELC, 전사수준통제) | 1장 전체, 2.1, 2.2, 2.3, 2.4.7, 2.7.1 | 31 |
 | **기타 (3-other)** | ITGC 거의 무관, 참고용 | 3장 개인정보 처리단계 | 21 |
 
 직접 영역은 다시 ITGC 표준 4영역으로 나눈다.
@@ -53,7 +53,7 @@ KISA 현행 ISMS-P 인증기준 **101개** (2023.11 안내서 기준)를 ITGC 3�
 ├── 00-meta/                         배경, 방법론, 읽는 순서
 ├── 01-itgc-mapping/                 ITGC 3가지 분류별 매핑 (메인)
 │   ├── MATRIX.md                    ISMS × ITGC 양방향 매핑 매트릭스 (101개 한 페이지)
-│   ├── 1-direct/                    ITGC 직접 매핑 (~49)
+│   ├── 1-direct/                    ITGC 직접 매핑 (49)
 │   │   ├── apd/                     Access to Programs and Data
 │   │   ├── pc/                      Program Changes
 │   │   ├── co/                      Computer Operations
@@ -63,14 +63,14 @@ KISA 현행 ISMS-P 인증기준 **101개** (2023.11 안내서 기준)를 ITGC 3�
 │   │   │   ├── dr/                  2.12.x 재해복구
 │   │   │   └── physical/            2.4.x 물리
 │   │   └── pd/                      Program Development
-│   ├── 2-indirect/                  ITGC 간접 매핑 — ELC (~31)
+│   ├── 2-indirect/                  ITGC 간접 매핑 — ELC (31)
 │   │   └── elc/
 │   │       ├── governance/          1장 관리체계
 │   │       ├── policy/              2.1, 2.4.7
 │   │       ├── personnel/           2.2 인적보안
 │   │       ├── third-party/         2.3 외부자
 │   │       └── crypto-policy/       2.7.1 암호정책
-│   └── 3-other/                     ITGC 거의 무관, 참고용 (~21)
+│   └── 3-other/                     ITGC 거의 무관, 참고용 (21)
 │       └── privacy-lifecycle/       3장 개인정보 처리단계
 │           ├── 3.1-collection/      수집
 │           ├── 3.2-use/             보유·이용
@@ -195,7 +195,7 @@ KISA 안내서와 회계감사기준서의 본문은 verbatim 인용하지 않�
 
 ## 컨트리뷰션
 
-현재 이 레포는 작성자 개인의 학습 노트 단계로, PR을 받지 않습니다. 매핑 자료가 일정 수준 쌓이면 컨트리뷰션 정책을 별도로 안내할 예정입니다.
+이 레포는 작성자 개인의 학습 노트이므로 PR을 받지 않습니다. 컨트리뷰션 정책은 별도로 정해 안내합니다.
 
 오류 제보·매핑 보완 의견은 GitHub Issues로 부탁드립니다.
 

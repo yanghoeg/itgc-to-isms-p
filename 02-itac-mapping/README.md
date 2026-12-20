@@ -4,7 +4,7 @@ ITAC(IT Application Controls, 응용 통제) → ISMS-P 매핑.
 
 ITGC가 정보시스템 인프라·접근·변경의 **일반 통제**라면, ITAC는 개별 응용프로그램(ERP·HR·회계·SCM 등) 안에서 **개별 트랜잭션의 정합성·완전성·정확성·타당성**을 보장하는 통제다.
 
-> 작성 중이다. ITGC 영역(`01-itgc-mapping/`)을 우선 정리하고, 일정 수준 채워지면 ITAC 매핑을 본격적으로 시작한다.
+> `01-itgc-mapping/` 101개 인증기준 본문은 완료됐다. 이 폴더에는 아직 이 README만 있고, 프로세스별 ITAC 문서는 작성하지 않았다. 아래에 다룰 범위와 분류 입장만 확정해 둔다.
 
 ## 1. ITAC란 무엇인가
 
@@ -95,16 +95,9 @@ ITAC 매핑은 ITGC와 다르게 **프로세스 단위로** 다음 순서에 따
 4. **ITGC 의존성** — 어느 ITGC 영역(주로 PC·APD)이 effective여야 신뢰 가능한지 명시
 5. **결함 사례** — KISA 안내서에는 ITAC 사례가 거의 없음. 빅4 결함 패턴 참고 (NDA 회피 위해 일반화)
 
-## 6. 작성 우선순위
+## 6. 작성 계획
 
-ITGC 영역(`01-itgc-mapping/`) 30개 이상 작성 완료 후 본격 시작. 그 전에는 이 README + 5개 프로세스별 placeholder만 유지.
-
-예상 페이지 (placeholder 단계):
-- `processes/o2c-매출.md`
-- `processes/p2p-매입.md`
-- `processes/inventory-재고.md`
-- `processes/closing-결산.md`
-- `processes/hr-payroll-급여.md`
+ITGC 영역(`01-itgc-mapping/`) 101개 본문은 완료됐고, ITAC는 이 README로 범위와 분류 입장만 확정한 상태다. 프로세스별 문서는 아직 작성하지 않았으므로 작성에 들어갈 때 매출(O2C)·매입(P2P)·재고·결산·HR/급여 5개 프로세스부터 시작한다.
 
 ## 관련 참조
 

@@ -8,9 +8,9 @@ ITGC 표준 4영역(APD/PC/CO/PD)에 직접 매핑되는 정도에 따라 3가�
 
 | 분류 | 의미 | 폴더 | 인증기준 수 |
 |---|---|---|---|
-| **1-direct** | ITGC가 직접 다루는 영역 (APD/PC/CO/PD에 직결) | [`1-direct/`](./1-direct/) | ~49 |
-| **2-indirect** | ITGC가 간접 다루는 영역 (Entity-Level Controls) | [`2-indirect/`](./2-indirect/) | ~31 |
-| **3-other** | ITGC가 거의 안 다루지만 참고 가치 있는 영역 (개인정보 처리단계) | [`3-other/`](./3-other/) | ~21 |
+| **1-direct** | ITGC가 직접 다루는 영역 (APD/PC/CO/PD에 직결) | [`1-direct/`](./1-direct/) | 49 |
+| **2-indirect** | ITGC가 간접 다루는 영역 (Entity-Level Controls) | [`2-indirect/`](./2-indirect/) | 31 |
+| **3-other** | ITGC가 거의 안 다루지만 참고 가치 있는 영역 (개인정보 처리단계) | [`3-other/`](./3-other/) | 21 |
 | **합계** | | | **101** |
 
 ## ITGC 약어
@@ -32,4 +32,4 @@ ITGC 표준 4영역(APD/PC/CO/PD)에 직접 매핑되는 정도에 따라 3가�
 
 각 페이지 상단에는 KISA 기준 판본과 공식 기준 요약·작성자 실무 판단의 구분을 표시하고, 하단에는 관련 인증기준과 법규·표준을 정리한다.
 
-> 2026-07-26 기준 101개 인증기준의 1차 본문 작성을 완료했다. 전체 목록과 상세 페이지 링크는 [`MATRIX.md`](./MATRIX.md)에서 확인한다.
+> 101개 인증기준의 1차 본문 작성을 완료했다. 전체 목록과 상세 페이지 링크는 [`MATRIX.md`](./MATRIX.md)에서 확인한다.
